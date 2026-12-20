@@ -34,11 +34,13 @@ her grandson stealing a piece of candied ginger. They share a smile.
 
 ## Films illustrating the Đông Hồ folk art skill
 
-Describe a scene and the skill guides your AI agent in making a print. We animated these two stories separately to bring the illustrations to life.
+Describe a scene and the skill guides your AI agent in making a print. We animated these three stories separately to bring the illustrations to life.
 
-| [![A breeze beneath the trees](docs/art/lam-ha-thanh-phong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#lam-ha-thanh-phong) | [![The carp becomes a dragon](docs/art/ca-chep-hoa-rong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#ca-chep-hoa-rong) |
-|:---:|:---:|
-| **[A breeze beneath the trees](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#lam-ha-thanh-phong) · 49 seconds** | **[The carp becomes a dragon](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#ca-chep-hoa-rong) · 40 seconds** |
+| [![A breeze beneath the trees](docs/art/lam-ha-thanh-phong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#lam-ha-thanh-phong) | [![The carp becomes a dragon](docs/art/ca-chep-hoa-rong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#ca-chep-hoa-rong) | [![King Lê returns the sword](docs/art/vua-le-tra-guom-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#vua-le-tra-guom) |
+|:---:|:---:|:---:|
+| **[A breeze beneath the trees](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#lam-ha-thanh-phong) · 49 seconds** | **[The carp becomes a dragon](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#ca-chep-hoa-rong) · 40 seconds** | **[King Lê returns the sword](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#vua-le-tra-guom) · 40 seconds** |
+
+[View the illustration of King Lê returning the sword](docs/art/vua-le-tra-guom.jpg)
 
 ## One story, six choices
 

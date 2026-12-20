@@ -34,11 +34,13 @@ Mình đã gom những ghi chép về cách đặt hình, chia mảng màu và d
 
 ## Phim minh họa cho skill tạo tranh Đông Hồ
 
-Bạn kể chuyện, skill giúp trợ lý AI tạo tranh. Hai phim dưới đây được dựng riêng để bạn thấy câu chuyện trong tranh chuyển động.
+Bạn kể chuyện, skill giúp trợ lý AI tạo tranh. Ba phim dưới đây được dựng riêng để bạn thấy câu chuyện trong tranh chuyển động.
 
-| [![Lâm hạ thanh phong](docs/art/lam-ha-thanh-phong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#lam-ha-thanh-phong) | [![Cá chép hóa rồng](docs/art/ca-chep-hoa-rong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#ca-chep-hoa-rong) |
-|:---:|:---:|
-| **[Lâm hạ thanh phong](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#lam-ha-thanh-phong) · 49 giây** | **[Cá chép hóa rồng](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#ca-chep-hoa-rong) · 40 giây** |
+| [![Lâm hạ thanh phong](docs/art/lam-ha-thanh-phong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#lam-ha-thanh-phong) | [![Cá chép hóa rồng](docs/art/ca-chep-hoa-rong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#ca-chep-hoa-rong) | [![Vua Lê trả gươm](docs/art/vua-le-tra-guom-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#vua-le-tra-guom) |
+|:---:|:---:|:---:|
+| **[Lâm hạ thanh phong](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#lam-ha-thanh-phong) · 49 giây** | **[Cá chép hóa rồng](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#ca-chep-hoa-rong) · 40 giây** | **[Vua Lê trả gươm](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#vua-le-tra-guom) · 40 giây** |
+
+[Xem tranh Vua Lê trả gươm](docs/art/vua-le-tra-guom.jpg)
 
 ## Sáu cách để bạn tạo dấu ấn riêng
 

@@ -12,4 +12,4 @@ For background on the living craft, see the [Vietnamese cultural heritage depart
 
 ## Animated examples
 
-*A breeze beneath the trees* and *The carp becomes a dragon* illustrate the image-making skill. The video sequences were made separately with Google Flow (Veo 3.1 Lite), project artwork, editing and original synthesized music. The carp film also uses character and scenery studies and a transformation keyframe made with Muse. The bilingual prompts describe the illustrations. The skill itself does not render films.
+*A breeze beneath the trees*, *The carp becomes a dragon* and *King Lê returns the sword* illustrate the image-making skill. The video sequences were made separately with Google Flow (Veo 3.1 Lite), project artwork, editing and original synthesized music. The carp film also uses character and scenery studies and a transformation keyframe made with Muse. The sword film combines Gemini artwork and storyboards with a separately animated sword flight. The bilingual prompts describe the illustrations. The skill itself does not render films.
