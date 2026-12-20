@@ -6,7 +6,7 @@
 
 *Hội làng · Village Festival. An AI illustration inspired by the folk prints of Đông Hồ, Vietnam.*
 
-Đông Hồ prints inspired me to make this skill. Tell a story in your own words, and an AI agent will illustrate it with the bold lines and flat colours of the woodblock tradition.
+I made this skill to share my love of Đông Hồ, a colourful Vietnamese folk art tradition. Copy the [GitHub link](https://github.com/Data-Art-ember/dong-ho-folk-art-generator), ask your AI agent to install the skill, then describe any scene you like and see it take shape in the style of Đông Hồ prints.
 
 In the village of Đông Hồ in northern Vietnam, a print begins with a sheet of dó paper. A brush leaves tiny flecks of ground shell that catch the light. The printmaker lays down one colour at a time, each from a different wooden block. The black outlines come last.
 
@@ -46,9 +46,9 @@ her grandson stealing a piece of candied ginger. They share a smile.
 
 The skill guides an AI agent in creating still illustrations inspired by Đông Hồ. I made these three films separately to bring the stories in the prints to life. The skill does not generate video.
 
-| [![A breeze beneath the trees](docs/art/lam-ha-thanh-phong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#lam-ha-thanh-phong) | [![The carp becomes a dragon](docs/art/ca-chep-hoa-rong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#ca-chep-hoa-rong) | [![King Lê returns the sword](docs/art/vua-le-tra-guom-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#vua-le-tra-guom) |
+| [![The nine-tailed fox](docs/art/lam-ha-thanh-phong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#lam-ha-thanh-phong) | [![The carp becomes a dragon](docs/art/ca-chep-hoa-rong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#ca-chep-hoa-rong) | [![King Lê returns the sword](docs/art/vua-le-tra-guom-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#vua-le-tra-guom) |
 |:---:|:---:|:---:|
-| **[A breeze beneath the trees](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#lam-ha-thanh-phong) · 49 seconds** | **[The carp becomes a dragon](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#ca-chep-hoa-rong) · 40 seconds** | **[King Lê returns the sword](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#vua-le-tra-guom) · 40 seconds** |
+| **[The nine-tailed fox](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#lam-ha-thanh-phong) · 49 seconds** | **[The carp becomes a dragon](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#ca-chep-hoa-rong) · 40 seconds** | **[King Lê returns the sword](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#vua-le-tra-guom) · 40 seconds** |
 
 [View the illustration of King Lê returning the sword](docs/art/vua-le-tra-guom.jpg)
 

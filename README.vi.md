@@ -6,7 +6,9 @@
 
 Tranh Đông Hồ là dòng tranh dân gian khắc gỗ của Việt Nam, bắt nguồn từ làng Đông Hồ bên bờ sông Đuống, Bắc Ninh. Mỗi độ Tết đến, một đàn lợn con quây bên mẹ, một em bé ôm gà trống hay một đôi cá chép theo người mua về nhà, mang theo lời chúc năm mới đủ đầy.
 
-Mình lấy cảm hứng từ tranh Đông Hồ để làm skill này. Bạn cứ kể chuyện bằng lời thường ngày, trợ lý AI sẽ giúp bạn vẽ lại bằng những nét khắc mộc mạc và mảng màu dân gian.
+Mình làm skill này vì yêu tranh Đông Hồ và mong nhiều người biết đến dòng tranh dân gian đầy màu sắc này của Việt Nam. Bạn cứ sao chép [đường dẫn GitHub](https://github.com/Data-Art-ember/dong-ho-folk-art-generator), gửi cho trợ lý AI và nhờ cài skill. Rồi thử tả bất kỳ cảnh nào bạn thích, chờ xem câu chuyện của mình hiện lên qua nét tranh Làng Hồ.
+
+## Giới thiệu về Skill tạo tranh theo nét Đông Hồ
 
 Vẻ đẹp của tranh Đông Hồ bắt đầu từ tờ giấy. Người thợ nghiền vỏ điệp thành bột, trộn với hồ rồi quét lên giấy dó. Nghiêng tờ giấy một chút dưới ánh sáng, ta thấy những hạt điệp li ti ánh lên theo từng vệt chổi.
 
@@ -16,7 +18,7 @@ Mỗi màu có một ván khắc riêng. Qua từng lượt in, những mảng m
 
 [Xem phim trên trình duyệt](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#film) · [Tệp MP4](docs/dong-ho.mp4) · [Phụ đề tiếng Việt](docs/dong-ho.vi.srt)
 
-## Từ lời bạn kể, một bức tranh ra đời
+## Từ lời mô tả của bạn, một bức tranh Đông Hồ ra đời
 
 Nếu được chọn một khoảnh khắc trong tích cá chép vượt Vũ Môn để vẽ, bạn sẽ chọn lúc nào?
 
@@ -26,21 +28,21 @@ Nếu được chọn một khoảnh khắc trong tích cá chép vượt Vũ M�
 
 Mình đã gom những ghi chép về cách đặt hình, chia mảng màu và dùng nét khắc thành một bộ hướng dẫn cho trợ lý AI. Bạn cứ kể bằng lời của mình, kể cả khi câu chuyện chỉ vừa hiện lên trong trí tưởng tượng.
 
-> Dưới bóng cây bên suối, một thư sinh ngồi nghỉ, tay vẫn cầm quạt. Một chú hồ ly trắng lăn quả bóng đến bên chân chàng, ngẩng đầu chờ chàng chơi cùng.
+> Dưới bóng cây bên suối, một thư sinh ngồi nghỉ, tay vẫn cầm quạt. Một chú hồ ly trắng chín đuôi lăn quả bóng đến bên chân chàng, ngẩng đầu chờ chàng chơi cùng.
 
-![Lâm hạ thanh phong](docs/art/lam-ha-thanh-phong.png)
+![Cửu vĩ hồ ly](docs/art/lam-ha-thanh-phong.png)
 
-*Lâm hạ thanh phong · 林下清風 · Tranh minh họa bằng AI của dự án.*
+*Cửu vĩ hồ ly · Tranh minh họa bằng AI của dự án.*
 
 Điều mình mong nhất là khi ngắm một bức tranh được tạo bằng Skill này, dù câu chuyện trong tranh có mới đến đâu, bạn vẫn nhận ra nét riêng của Đông Hồ. Mình mong AI có thể góp một phần nhỏ vào việc gìn giữ hồn tranh. Biết đâu, từ bức tranh đầu tiên tự tay mình nghĩ ra, bạn sẽ muốn về làng, tận mắt xem người thợ đặt ván, in màu, rồi nâng tờ tranh lên.
 
-## Phim minh họa cho skill tạo tranh Đông Hồ
+## Mô tả 3 tích xưa, tạo 3 bức tranh đặc sắc theo nét Làng Hồ
 
 Skill giúp trợ lý AI vẽ tranh tĩnh theo tinh thần Đông Hồ. Mình dựng riêng ba phim từ những bức tranh ấy để bạn thấy câu chuyện trong tranh chuyển động. Skill không tạo video.
 
-| [![Lâm hạ thanh phong](docs/art/lam-ha-thanh-phong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#lam-ha-thanh-phong) | [![Cá chép hóa rồng](docs/art/ca-chep-hoa-rong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#ca-chep-hoa-rong) | [![Vua Lê trả gươm](docs/art/vua-le-tra-guom-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#vua-le-tra-guom) |
+| [![Cửu vĩ hồ ly](docs/art/lam-ha-thanh-phong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#lam-ha-thanh-phong) | [![Cá chép hóa rồng](docs/art/ca-chep-hoa-rong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#ca-chep-hoa-rong) | [![Vua Lê trả gươm](docs/art/vua-le-tra-guom-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#vua-le-tra-guom) |
 |:---:|:---:|:---:|
-| **[Lâm hạ thanh phong](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#lam-ha-thanh-phong) · 49 giây** | **[Cá chép hóa rồng](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#ca-chep-hoa-rong) · 40 giây** | **[Vua Lê trả gươm](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#vua-le-tra-guom) · 40 giây** |
+| **[Cửu vĩ hồ ly](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#lam-ha-thanh-phong) · 49 giây** | **[Cá chép hóa rồng](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#ca-chep-hoa-rong) · 40 giây** | **[Vua Lê trả gươm](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#vua-le-tra-guom) · 40 giây** |
 
 [Xem tranh Vua Lê trả gươm](docs/art/vua-le-tra-guom.jpg)
 
