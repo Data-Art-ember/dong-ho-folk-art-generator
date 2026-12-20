@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dong Ho Folk Art Generator"
+  short_description: "Tạo và phân tích tranh phong cách Dân gian Đông Hồ Việt Nam"
+  default_prompt: "Sử dụng $dong-ho-folk-art-generator để chuyển đổi ý tưởng, chủ đề hoặc hình ảnh này thành một bức tranh Dân gian Đông Hồ chuẩn mực trên nền giấy điệp."
