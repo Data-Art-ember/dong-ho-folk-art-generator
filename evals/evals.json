@@ -1,0 +1,59 @@
+{
+  "eval_cases": [
+    {
+      "id": "eval_01_chuc_tung_vinh_hoa",
+      "category": "CHUC_TUNG",
+      "user_prompt": "Tạo một bức tranh Đông Hồ chúc phúc năm mới hình em bé ôm gà trống đại cát",
+      "expected_elements": {
+        "subject": "Chubby Vietnamese toddler holding a golden rooster",
+        "medium": "Traditional handmade Diep paper with pine needle brush strokes",
+        "palette": "5 natural pigments: soot black, cinnabar red, sophora yellow, verdigris green, shell white",
+        "style": "Flat 2D woodblock print with bold black contours and no cast shadows"
+      }
+    },
+    {
+      "id": "eval_02_sinh_hoat_tha_dieu",
+      "category": "SINH_HOAT",
+      "user_prompt": "Vẽ tranh Đông Hồ cảnh mục đồng nằm ngửa trên lưng trâu thả diều ngày hè thanh bình",
+      "expected_elements": {
+        "subject": "Shepherd boy lying on water buffalo flying a kite",
+        "medium": "Handmade Dó paper coated with shimmering crushed scallop shell paste",
+        "palette": "Natural folk palette with warm ivory paper background",
+        "style": "2D flat folk composition, calligraphic inscription, rustic rural atmosphere"
+      }
+    },
+    {
+      "id": "eval_03_trao_phung_dam_cuoi_chuot",
+      "category": "TRAO_PHUNG",
+      "user_prompt": "Tạo tranh Đông Hồ phong cách Đám cưới chuột: đàn chuột rước dâu và cống lễ cho mèo",
+      "expected_elements": {
+        "subject": "Anthropomorphic mice wedding procession bribing a fat cat",
+        "medium": "Traditional Vietnamese woodblock relief print on textured Diep paper",
+        "palette": "Flat blocks of brick red, warm yellow, copper green, soot black",
+        "style": "Multi-tier horizontal narrative, witty satirical folk expression"
+      }
+    },
+    {
+      "id": "eval_04_lich_su_hai_ba_trung",
+      "category": "LICH_SU",
+      "user_prompt": "Vẽ tranh Đông Hồ Hai Bà Trưng cưỡi voi xuất trận đánh giặc",
+      "expected_elements": {
+        "subject": "Trung Sisters riding war elephants with swords and banners",
+        "medium": "Authentic woodblock engraving on handmade shell-coated paper",
+        "palette": "5 natural organic pigments, bold woodblock chisel linework",
+        "style": "Heroic Vietnamese folk style, flat 2D action scene"
+      }
+    },
+    {
+      "id": "eval_05_hien_dai_lap_trinh_vien",
+      "category": "HIEN_DAI_HOA",
+      "user_prompt": "Hãy vẽ một kỹ sư công nghệ ngồi lập trình máy tính dưới gốc cây đa theo phong cách tranh dân gian Đông Hồ",
+      "expected_elements": {
+        "subject": "Software engineer with laptop under banyan tree adapted into Dong Ho folk style",
+        "medium": "Handmade Diep paper with mica sheen and pine needle texture",
+        "palette": "Traditional 5-color natural palette, bold chisel outlines",
+        "style": "Flat 2D folk transformation, Vietnamese rural aesthetics"
+      }
+    }
+  ]
+}

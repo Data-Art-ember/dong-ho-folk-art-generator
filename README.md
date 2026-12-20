@@ -1,0 +1,53 @@
+# Đông Hồ · Vietnamese folk art for AI agents
+
+[Tiếng Việt](README.vi.md)　·　[**Download the skill ↓**](https://raw.githubusercontent.com/Data-Art-ember/dong-ho-folk-art-generator/main/docs/dong-ho-folk-art-generator.zip)　·　[Watch the film · 2 min](https://data-art-ember.github.io/dong-ho-folk-art-generator/#film)　·　[Try six variations](https://data-art-ember.github.io/dong-ho-folk-art-generator/#studio)
+
+[![Hội làng — a flute player on a buffalo, a wedding procession of mice and a family of pigs](docs/art/hoi-lang.png)](https://data-art-ember.github.io/dong-ho-folk-art-generator/)
+
+*Hội làng · Village Festival. An AI illustration inspired by the folk prints of Đông Hồ, Vietnam.*
+
+In the village of Đông Hồ in northern Vietnam, a print begins with a sheet of dó paper. A brush leaves tiny flecks of ground shell that catch the light. The printmaker lays down one colour at a time, each from a different wooden block. The black outlines come last.
+
+This open-source skill gives an AI agent a way to interpret a story through that visual language. Start with a memory, a photograph or one impossible detail.
+
+> Paint a carp at the instant it clears the waterfall. Give it a dragon’s head, but let it keep the tail of a fish.
+
+![A carp at the instant of transformation](docs/art/vu-mon.jpg)
+
+## Make your first print
+
+1. Download [the small skill ZIP](docs/dong-ho-folk-art-generator.zip) and extract it. The folder contains [SKILL.md](SKILL.md), six reference guides, agent settings and five example tests.
+2. For Codex, place the extracted `dong-ho-folk-art-generator` folder in `~/.agents/skills/`. Start a new session. If you already have a copy, keep a backup before replacing it.
+3. In a session with image generation, try this request.
+
+```text
+$dong-ho-folk-art-generator Paint a family posing for a Tết photograph.
+Everyone looks at the camera except Grandma. She has just caught
+her grandson stealing a piece of candied ginger. They share a smile.
+```
+
+![Grandmother and grandson sharing a glance at Tết](docs/art/doan-vien.png)
+
+*Đoàn viên · Reunion. Illustrations show possible results. Outputs vary by model.*
+
+**Working with text only?** Ask for a four-part prompt to take to your preferred image tool. The skill also supports photo adaptation and visual analysis. It contains no image model or API key.
+
+## One story, six choices
+
+[![Six variations of the carp story, exploring composition, subject, colour, paper, mood and calligraphy](docs/art/sau-ban-in.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/#studio)
+
+Change the composition, the focal subject, the palette, the texture of the paper and ink, the mood, or the inscription and seal. [Explore the six studies](https://data-art-ember.github.io/dong-ho-folk-art-generator/#studio) or read the [variation guide](references/dong-ho-variation-engine.md).
+
+## Watch the story
+
+[![Watch the two-minute film — a brush spreading shell paste across paper](docs/art/giay-diep.png)](https://data-art-ember.github.io/dong-ho-folk-art-generator/#film)
+
+[Play in browser](https://data-art-ember.github.io/dong-ho-folk-art-generator/#film) · [MP4](docs/dong-ho.mp4) · [Vietnamese subtitles](docs/dong-ho.vi.srt) · [English transcript](docs/transcript.md)
+
+## Help improve the project
+
+Try a [test case](evals/evals.json) against the [visual checklist](references/dong-ho-quality-gate.md). In an issue, share your prompt, model and the detail that needs attention. Artists, printmakers and readers of Hán Nôm are especially welcome. Please include sources for historical or inscription corrections.
+
+The guides are written in Vietnamese. This edition includes notes on 24 prints. The photographs used for study remain outside the distribution. The AI illustrations are contemporary interpretations. Have inscriptions checked before printing.
+
+Created by [@Data-Art-ember](https://github.com/Data-Art-ember) · [MIT](LICENSE) · [Credits and sources](NOTICE.md)

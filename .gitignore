@@ -1,0 +1,4 @@
+.DS_Store
+.env*
+Collection/
+original_repo/
