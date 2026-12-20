@@ -9,3 +9,7 @@ The illustrations are AI interpretations. The public film uses AI-generated work
 The English narration was generated locally from the project script with the [af_heart voice](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) in [Kokoro-82M v1.0](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), using [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx). Only the mixed soundtrack is included. Model weights and voice files are not distributed.
 
 For background on the living craft, see the [Vietnamese cultural heritage department](https://dsvh.gov.vn/tranh-dan-gian-dong-ho-3151) and [inventory hosted by UNESCO](https://ich.unesco.org/doc/download.php?versionID=81372). Cultural interpretations and inscriptions in this project are working notes. Check important wording with a qualified reader before printing.
+
+## Animated examples
+
+*A breeze beneath the trees* and *The carp becomes a dragon* illustrate the image-making skill. The video sequences were made separately with Google Flow (Veo 3.1 Lite), project artwork, editing and original synthesized music. The carp film also uses character and scenery studies and a transformation keyframe made with Muse. The bilingual prompts describe the illustrations. The skill itself does not render films.

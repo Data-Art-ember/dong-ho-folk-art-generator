@@ -32,6 +32,14 @@ her grandson stealing a piece of candied ginger. They share a smile.
 
 **Working with text only?** Ask for a four-part prompt to take to your preferred image tool. The skill also supports photo adaptation and visual analysis. It contains no image model or API key.
 
+## Films illustrating the Đông Hồ folk art skill
+
+Describe a scene and the skill guides your AI agent in making a print. We animated these two stories separately to bring the illustrations to life.
+
+| [![A breeze beneath the trees](docs/art/lam-ha-thanh-phong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#lam-ha-thanh-phong) | [![The carp becomes a dragon](docs/art/ca-chep-hoa-rong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#ca-chep-hoa-rong) |
+|:---:|:---:|
+| **[A breeze beneath the trees](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#lam-ha-thanh-phong) · 49 seconds** | **[The carp becomes a dragon](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#ca-chep-hoa-rong) · 40 seconds** |
+
 ## One story, six choices
 
 [![Six variations of the carp story, exploring composition, subject, colour, paper, mood and calligraphy](docs/art/sau-ban-in.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/#studio)

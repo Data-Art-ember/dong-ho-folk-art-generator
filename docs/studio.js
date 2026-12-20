@@ -16,3 +16,8 @@ $('copy').onclick=async()=>{
  setTimeout(()=>{b.innerHTML=old;b.disabled=false},1600)
 }
 render()
+document.querySelectorAll('video').forEach(player=>{
+ player.addEventListener('play',()=>{
+  document.querySelectorAll('video').forEach(other=>{if(other!==player)other.pause()})
+ })
+})

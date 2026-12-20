@@ -32,6 +32,14 @@ Mình đã gom những ghi chép về cách đặt hình, chia mảng màu và d
 
 Điều mình mong nhất là khi ngắm một bức tranh được tạo bằng Skill này, dù câu chuyện trong tranh có mới đến đâu, bạn vẫn nhận ra nét riêng của Đông Hồ. Mình mong AI có thể góp một phần nhỏ vào việc gìn giữ hồn tranh. Biết đâu, từ bức tranh đầu tiên tự tay mình nghĩ ra, bạn sẽ muốn về làng, tận mắt xem người thợ đặt ván, in màu, rồi nâng tờ tranh lên.
 
+## Phim minh họa cho skill tạo tranh Đông Hồ
+
+Bạn kể chuyện, skill giúp trợ lý AI tạo tranh. Hai phim dưới đây được dựng riêng để bạn thấy câu chuyện trong tranh chuyển động.
+
+| [![Lâm hạ thanh phong](docs/art/lam-ha-thanh-phong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#lam-ha-thanh-phong) | [![Cá chép hóa rồng](docs/art/ca-chep-hoa-rong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#ca-chep-hoa-rong) |
+|:---:|:---:|
+| **[Lâm hạ thanh phong](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#lam-ha-thanh-phong) · 49 giây** | **[Cá chép hóa rồng](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#ca-chep-hoa-rong) · 40 giây** |
+
 ## Sáu cách để bạn tạo dấu ấn riêng
 
 [![Sáu biến thể cá chép hóa rồng](docs/art/sau-ban-in.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#studio)
