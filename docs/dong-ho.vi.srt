@@ -28,68 +28,105 @@ Qua từng lượt in, những mảng màu hiện dần trên giấy.
 Sau cùng, người thợ mới in nét đen.
 
 8
+00:00:32,400 --> 00:00:37,153
+Để viết skill về tranh Đông Hồ Việt Nam,
+mình bắt đầu từ 24 bức tranh dân gian.
+
+9
+00:00:38,000 --> 00:00:42,323
+Mình xem từng bức. Nét khắc dừng ở đâu,
+mảng màu bắt đầu từ đâu?
+
+10
+00:00:44,000 --> 00:00:48,021
+Một nét cong dài ôm trọn cả đàn lợn.
+
+11
+00:00:49,000 --> 00:00:52,983
+Thử nhìn theo mắt cậu bé.
+Khoảng giấy để trống bỗng thành bầu trời.
+
+12
+00:00:55,700 --> 00:01:00,966
+Từ hội làng, ta bước vào những câu chuyện
+về người anh hùng được kể qua bao đời.
+
+13
+00:01:03,700 --> 00:01:06,767
+Có khi, người làm tranh lại rủ ta cùng cười.
+
+14
+00:01:07,800 --> 00:01:10,417
+Đến đám cưới nhà chuột, mèo cũng có phần.
+
+15
+00:01:12,000 --> 00:01:17,139
+Mình gom những điều học được thành chỉ dẫn,
+để câu chuyện của bạn hiện lên qua nét mực.
+
+16
 00:01:20,400 --> 00:01:24,786
 Ở Việt Nam, bức tranh treo trong nhà
 cũng có thể là một lời chúc năm mới.
 
-9
+17
 00:01:27,000 --> 00:01:32,787
 Lưng lợn mẹ cong tròn, ôm lấy năm lợn con.
 Hai cái mõm bé xíu chạm nhau.
 
-10
+18
 00:01:34,400 --> 00:01:37,741
 Giờ hãy nhìn cả nhà đang chụp ảnh ngày Tết.
 
-11
+19
 00:01:39,000 --> 00:01:42,295
 Bà vừa bắt gặp một bàn tay nhỏ đang lén lấy mứt.
 
-12
+20
 00:01:44,400 --> 00:01:48,601
 Cả nhà nhìn thẳng vào ống kính.
 Riêng hai bà cháu có một bí mật nhỏ.
 
-13
+21
 00:01:52,300 --> 00:01:54,829
 Có những câu chuyện chỉ cần một ánh nhìn.
 
-14
+22
 00:01:56,000 --> 00:01:59,658
 Dưới bóng cây, hồ ly trắng đang chờ bạn cùng chơi.
 
-15
+23
 00:02:01,000 --> 00:02:04,474
 Còn ở đây, một chú cá chép ngước lên.
 Rồi chuyện gì sẽ xảy ra?
 
-16
+24
 00:02:08,300 --> 00:02:11,813
 Hôm nay, bạn có thể kể tiếp bằng lời của chính mình.
 
-17
+25
 00:02:13,000 --> 00:02:15,934
 Hãy vẽ một con cá chép vượt thác.
 
-18
+26
 00:02:16,500 --> 00:02:20,453
 Đầu đã hóa rồng, mà đuôi vẫn là đuôi cá.
 
-19
+27
 00:02:22,000 --> 00:02:27,541
 Trợ lý AI dùng Skill Đông Hồ để chuyển lời bạn kể
 thành một bức tranh mới.
 
-20
+28
 00:02:28,500 --> 00:02:33,509
 Dời dòng thác sang bên. Thử sắc chàm.
 Để lộ những thớ giấy dó.
 
-21
+29
 00:02:34,000 --> 00:02:37,578
 Biết đâu, từ bức tranh của mình, bạn lại muốn về làng,
 
-22
+30
 00:02:39,000 --> 00:02:43,091
 nơi đôi tay người thợ vẫn gìn giữ
 nghề làm tranh Đông Hồ của Việt Nam.

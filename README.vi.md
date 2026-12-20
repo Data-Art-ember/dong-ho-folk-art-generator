@@ -1,10 +1,12 @@
 # Chuyện hôm nay, nét Đông Hồ
 
-[English](README.md)　·　[**Tải Skill ↓**](https://raw.githubusercontent.com/Data-Art-ember/dong-ho-folk-art-generator/main/docs/dong-ho-folk-art-generator.zip)　·　[Xem phim · 2:48](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#film)　·　[Thử sáu cách tạo hình](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#studio)
+[English](README.md)　·　[**Tải Skill ↓**](https://raw.githubusercontent.com/Data-Art-ember/dong-ho-folk-art-generator/main/docs/dong-ho-folk-art-generator.zip)　·　[Xem phim · 2:48](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#film)　·　[Thử sáu cách tạo hình](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#studio)　·　[24 tranh gốc](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#collection)
 
 [![Hội làng](docs/art/hoi-lang.png)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi)
 
 Tranh Đông Hồ là dòng tranh dân gian khắc gỗ của Việt Nam, bắt nguồn từ làng Đông Hồ bên bờ sông Đuống, Bắc Ninh. Mỗi độ Tết đến, một đàn lợn con quây bên mẹ, một em bé ôm gà trống hay một đôi cá chép theo người mua về nhà, mang theo lời chúc năm mới đủ đầy.
+
+Mình lấy cảm hứng từ tranh Đông Hồ để làm skill này. Bạn cứ kể chuyện bằng lời thường ngày, trợ lý AI sẽ giúp bạn vẽ lại bằng những nét khắc mộc mạc và mảng màu dân gian.
 
 Vẻ đẹp của tranh Đông Hồ bắt đầu từ tờ giấy. Người thợ nghiền vỏ điệp thành bột, trộn với hồ rồi quét lên giấy dó. Nghiêng tờ giấy một chút dưới ánh sáng, ta thấy những hạt điệp li ti ánh lên theo từng vệt chổi.
 
@@ -34,7 +36,7 @@ Mình đã gom những ghi chép về cách đặt hình, chia mảng màu và d
 
 ## Phim minh họa cho skill tạo tranh Đông Hồ
 
-Bạn kể chuyện, skill giúp trợ lý AI tạo tranh. Ba phim dưới đây được dựng riêng để bạn thấy câu chuyện trong tranh chuyển động.
+Skill giúp trợ lý AI vẽ tranh tĩnh theo tinh thần Đông Hồ. Mình dựng riêng ba phim từ những bức tranh ấy để bạn thấy câu chuyện trong tranh chuyển động. Skill không tạo video.
 
 | [![Lâm hạ thanh phong](docs/art/lam-ha-thanh-phong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#lam-ha-thanh-phong) | [![Cá chép hóa rồng](docs/art/ca-chep-hoa-rong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#ca-chep-hoa-rong) | [![Vua Lê trả gươm](docs/art/vua-le-tra-guom-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#vua-le-tra-guom) |
 |:---:|:---:|:---:|
@@ -49,6 +51,14 @@ Bạn kể chuyện, skill giúp trợ lý AI tạo tranh. Ba phim dưới đây
 Bạn có thể đổi bố cục, hình tượng chính, màu nền, chất giấy và nét in, sắc thái, hoặc cách đặt đề từ và triện son. [Xem từng lựa chọn](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#studio).
 
 ## Cài cho Codex
+
+Cài cho Codex bằng Node.js và Git. Sao lưu bản đã chỉnh sửa trước khi chạy lệnh, sau đó mở phiên mới.
+
+```sh
+npx -y skills@1.11.0 add Data-Art-ember/dong-ho-folk-art-generator#codex/skill -a codex -g -y
+```
+
+Hoặc cài bằng ZIP
 
 Tải [gói Skill](docs/dong-ho-folk-art-generator.zip) → Giải nén → Đặt thư mục `dong-ho-folk-art-generator` vào `~/.agents/skills/` → Mở phiên mới. Nếu đã cài phiên bản khác, hãy giữ một bản sao trước khi thay thế.
 

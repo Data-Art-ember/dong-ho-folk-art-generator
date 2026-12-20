@@ -8,13 +8,17 @@ function render(){
 }
 $('vi').onclick=()=>{en=false;render()}
 $('en').onclick=()=>{en=true;render()}
-$('copy').onclick=async()=>{
- try{await navigator.clipboard.writeText($('prompt').textContent)}
- catch{const r=document.createRange();r.selectNodeContents($('prompt'));const s=getSelection();s.removeAllRanges();s.addRange(r);if(!document.execCommand('copy'))return}
- const b=$('copy'),old=b.innerHTML
+function copyText(b,id){
+ b.onclick=async()=>{
+ try{await navigator.clipboard.writeText($(id).textContent)}
+ catch{const r=document.createRange();r.selectNodeContents($(id));const s=getSelection();s.removeAllRanges();s.addRange(r);if(!document.execCommand('copy'))return}
+ const old=b.innerHTML
  b.disabled=true;b.textContent=en?'Copied':'Đã chép'
  setTimeout(()=>{b.innerHTML=old;b.disabled=false},1600)
+ }
 }
+copyText($('copy'),'prompt')
+copyText($('copy-command'),'command')
 render()
 document.querySelectorAll('video').forEach(player=>{
  player.addEventListener('play',()=>{

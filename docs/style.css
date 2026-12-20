@@ -110,3 +110,12 @@ header .actions{justify-content:flex-start;gap:12px 20px}
  .story blockquote{font-size:15px;line-height:1.4}
  .story h2{font-size:26px;margin-bottom:10px}
 }
+.install{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:14px 16px;background:#f0e5cd}
+.install button{flex:none;font:600 14px system-ui}
+#start summary{cursor:pointer;color:#87311f}
+#start details{margin:12px 0}
+@media(max-width:550px){.install{display:block}.install button{display:block;margin-top:10px}}
+@media(min-width:900px) and (max-width:1140px){
+ .cover{grid-template-columns:44fr 52fr}
+ header h1{font-size:35px}
+}

@@ -14,6 +14,22 @@ With every impression, fields of colour appear.
 
 The black lines come last.
 
+This guide to Vietnam’s Dong Ho folk art began with twenty-four prints.
+
+I studied each one. Where does a line end and a patch of colour begin?
+
+See how one long curve gathers a whole family of pigs together.
+
+Follow the boy's gaze. Even the empty paper becomes sky.
+
+A village festival gives way to stories of heroes, carried down through generations.
+
+And sometimes, a print lets us in on a joke.
+
+Even the mice bring the cat a wedding gift.
+
+I turned those observations into a guide, so your own story can take shape in ink.
+
 In Vietnam, a picture on the wall could be a wish for the new year.
 
 Here, the mother's back curves over five little piglets. Two of them touch noses.

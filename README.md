@@ -1,10 +1,12 @@
 # Đông Hồ · Vietnamese folk art for AI agents
 
-[Tiếng Việt](README.vi.md)　·　[**Download the skill ↓**](https://raw.githubusercontent.com/Data-Art-ember/dong-ho-folk-art-generator/main/docs/dong-ho-folk-art-generator.zip)　·　[Watch the film · 2:48](https://data-art-ember.github.io/dong-ho-folk-art-generator/#film)　·　[Try six variations](https://data-art-ember.github.io/dong-ho-folk-art-generator/#studio)
+[Tiếng Việt](README.vi.md)　·　[**Download the skill ↓**](https://raw.githubusercontent.com/Data-Art-ember/dong-ho-folk-art-generator/main/docs/dong-ho-folk-art-generator.zip)　·　[Watch the film · 2:48](https://data-art-ember.github.io/dong-ho-folk-art-generator/#film)　·　[Try six variations](https://data-art-ember.github.io/dong-ho-folk-art-generator/#studio)　·　[24 prints](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#collection)
 
 [![Hội làng — a flute player on a buffalo, a wedding procession of mice and a family of pigs](docs/art/hoi-lang.png)](https://data-art-ember.github.io/dong-ho-folk-art-generator/)
 
 *Hội làng · Village Festival. An AI illustration inspired by the folk prints of Đông Hồ, Vietnam.*
+
+Đông Hồ prints inspired me to make this skill. Tell a story in your own words, and an AI agent will illustrate it with the bold lines and flat colours of the woodblock tradition.
 
 In the village of Đông Hồ in northern Vietnam, a print begins with a sheet of dó paper. A brush leaves tiny flecks of ground shell that catch the light. The printmaker lays down one colour at a time, each from a different wooden block. The black outlines come last.
 
@@ -15,6 +17,14 @@ This open-source skill gives an AI agent a way to interpret a story through that
 ![A carp at the instant of transformation](docs/art/vu-mon.jpg)
 
 ## Make your first print
+
+Install for Codex with Node.js and Git. Back up local edits before running the command, then start a new session.
+
+```sh
+npx -y skills@1.11.0 add Data-Art-ember/dong-ho-folk-art-generator#codex/skill -a codex -g -y
+```
+
+Alternatively, install from the ZIP
 
 1. Download [the small skill ZIP](docs/dong-ho-folk-art-generator.zip) and extract it. The folder contains [SKILL.md](SKILL.md), six reference guides, agent settings and five example tests.
 2. For Codex, place the extracted `dong-ho-folk-art-generator` folder in `~/.agents/skills/`. Start a new session. If you already have a copy, keep a backup before replacing it.
@@ -34,7 +44,7 @@ her grandson stealing a piece of candied ginger. They share a smile.
 
 ## Films illustrating the Đông Hồ folk art skill
 
-Describe a scene and the skill guides your AI agent in making a print. We animated these three stories separately to bring the illustrations to life.
+The skill guides an AI agent in creating still illustrations inspired by Đông Hồ. I made these three films separately to bring the stories in the prints to life. The skill does not generate video.
 
 | [![A breeze beneath the trees](docs/art/lam-ha-thanh-phong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#lam-ha-thanh-phong) | [![The carp becomes a dragon](docs/art/ca-chep-hoa-rong-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#ca-chep-hoa-rong) | [![King Lê returns the sword](docs/art/vua-le-tra-guom-film.jpg)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#vua-le-tra-guom) |
 |:---:|:---:|:---:|
