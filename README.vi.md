@@ -1,6 +1,6 @@
 # Chuyện hôm nay, nét Đông Hồ
 
-[English](README.md)　·　[**Tải Skill ↓**](https://raw.githubusercontent.com/Data-Art-ember/dong-ho-folk-art-generator/main/docs/dong-ho-folk-art-generator.zip)　·　[Xem phim · 2 phút](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#film)　·　[Thử sáu cách tạo hình](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#studio)
+[English](README.md)　·　[**Tải Skill ↓**](https://raw.githubusercontent.com/Data-Art-ember/dong-ho-folk-art-generator/main/docs/dong-ho-folk-art-generator.zip)　·　[Xem phim · 2:48](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#film)　·　[Thử sáu cách tạo hình](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi#studio)
 
 [![Hội làng](docs/art/hoi-lang.png)](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=vi)
 
@@ -63,6 +63,6 @@ nước xanh chàm. Đầu cá vừa hóa rồng, đuôi vẫn là đuôi cá.
 
 Dùng [5 tình huống thử](evals/evals.json) và [8 tiêu chí đối chiếu](references/dong-ho-quality-gate.md) để góp ý. Khi mở issue, hãy gửi câu lệnh, tên mô hình và chi tiết bạn muốn sửa. Nếu góp ý về đề từ hoặc lịch sử, bạn hãy kèm nguồn để cộng đồng đối chiếu.
 
-Bản này có ghi chú về 24 tranh, không phân phối các bản chụp tư liệu. Tranh minh họa do AI tạo. Hãy nhờ người am hiểu kiểm tra đề từ trước khi in.
+Phim giới thiệu lần lượt trình chiếu 24 tranh từ giây 32. Gói tải skill chỉ có ghi chú về các tranh này. [Nguồn ảnh](NOTICE.md). Tranh minh họa do AI tạo. Hãy nhờ người am hiểu kiểm tra đề từ trước khi in.
 
 [@Data-Art-ember](https://github.com/Data-Art-ember) · [MIT](LICENSE) · [Ghi công và nguồn](NOTICE.md)

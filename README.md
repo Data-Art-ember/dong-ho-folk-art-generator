@@ -1,6 +1,6 @@
 # Đông Hồ · Vietnamese folk art for AI agents
 
-[Tiếng Việt](README.vi.md)　·　[**Download the skill ↓**](https://raw.githubusercontent.com/Data-Art-ember/dong-ho-folk-art-generator/main/docs/dong-ho-folk-art-generator.zip)　·　[Watch the film · 2 min](https://data-art-ember.github.io/dong-ho-folk-art-generator/#film)　·　[Try six variations](https://data-art-ember.github.io/dong-ho-folk-art-generator/#studio)
+[Tiếng Việt](README.vi.md)　·　[**Download the skill ↓**](https://raw.githubusercontent.com/Data-Art-ember/dong-ho-folk-art-generator/main/docs/dong-ho-folk-art-generator.zip)　·　[Watch the film · 2:48](https://data-art-ember.github.io/dong-ho-folk-art-generator/#film)　·　[Try six variations](https://data-art-ember.github.io/dong-ho-folk-art-generator/#studio)
 
 [![Hội làng — a flute player on a buffalo, a wedding procession of mice and a family of pigs](docs/art/hoi-lang.png)](https://data-art-ember.github.io/dong-ho-folk-art-generator/)
 
@@ -50,7 +50,7 @@ Change the composition, the focal subject, the palette, the texture of the paper
 
 ## Watch the story
 
-[![Watch the two-minute film — a brush spreading shell paste across paper](docs/art/giay-diep.png)](https://data-art-ember.github.io/dong-ho-folk-art-generator/#film)
+[![Watch the film featuring 24 prints — a brush spreading shell paste across paper](docs/art/giay-diep.png)](https://data-art-ember.github.io/dong-ho-folk-art-generator/#film)
 
 [Play in browser](https://data-art-ember.github.io/dong-ho-folk-art-generator/#film) · [MP4](docs/dong-ho.mp4) · [Vietnamese subtitles](docs/dong-ho.vi.srt) · [English transcript](docs/transcript.md)
 
@@ -58,6 +58,6 @@ Change the composition, the focal subject, the palette, the texture of the paper
 
 Try a [test case](evals/evals.json) against the [visual checklist](references/dong-ho-quality-gate.md). In an issue, share your prompt, model and the detail that needs attention. Artists, printmakers and readers of Hán Nôm are especially welcome. Please include sources for historical or inscription corrections.
 
-The guides are written in Vietnamese. This edition includes notes on 24 prints. The photographs used for study remain outside the distribution. The AI illustrations are contemporary interpretations. Have inscriptions checked before printing.
+The guides are written in Vietnamese. This edition includes notes on 24 prints. The [film](https://data-art-ember.github.io/dong-ho-folk-art-generator/?lang=en#film) shows all 24 prints from 00:32. The skill ZIP contains no photographs. [Image credits](NOTICE.md). The AI illustrations are contemporary interpretations. Have inscriptions checked before printing.
 
 Created by [@Data-Art-ember](https://github.com/Data-Art-ember) · [MIT](LICENSE) · [Credits and sources](NOTICE.md)
