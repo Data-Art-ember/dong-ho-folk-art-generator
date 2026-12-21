@@ -125,3 +125,4 @@ header .actions{justify-content:flex-start;gap:12px 20px}
 .landscapes strong{display:block;font:bold 21px Georgia,serif;color:#862d1c;margin-bottom:5px}
 .landscapes figcaption{max-width:62ch;line-height:1.55}
 @media(max-width:700px){.landscapes{grid-template-columns:1fr;gap:24px}}
+@media(min-width:701px){.landscapes figure:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 12px);justify-self:center}}
